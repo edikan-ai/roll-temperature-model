@@ -1,0 +1,8 @@
+# Lower bounds are the oldest releases that have the features the code uses.
+numpy>=1.22
+scipy>=1.8
+pandas>=1.4
+matplotlib>=3.6       # layout='constrained' and width_ratios in plt.subplots
+streamlit>=1.28
+threadpoolctl>=3.0    # keeps the campaign run fast inside Streamlit
+pytest>=7.0           # the pythonpath setting in pytest.ini
